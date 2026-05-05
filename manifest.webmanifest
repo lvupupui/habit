@@ -1,6 +1,6 @@
 {
-  "name": "元五七每日习惯打卡器",
-  "short_name": "元五七打卡",
+  "name": "元五七习惯打卡器",
+  "short_name": "习惯打卡",
   "description": "元五七粉色习惯打卡手机小工具",
   "start_url": "./",
   "scope": "./",
